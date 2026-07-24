@@ -33,6 +33,3 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
           publish_branch: gh-pages
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
